@@ -24,7 +24,9 @@ left in the first load is its five refusal messages, the header link and the
 lobby button, about 0.5 KB, against 0.3 KB of headroom. It moved 217 -> 218
 KB with the public pages' addresses per language (#1462), decided by the
 owner: the header's links, the picker and the overlays keeping a page's
-language are about 0.6 KB that every first load runs.
+language are about 0.6 KB that every first load runs. It moved 218 -> 219 KB
+with react-router 7.18.2 -> 7.18.7 (#1553), taken to clear its advisories:
+the five patch releases add about 0.5 KB to the vendor chunk.
 
 Written for the frontend performance epic (#981), so each change in it is
 measured the same way before and after. */
