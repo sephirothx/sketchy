@@ -54,7 +54,8 @@ Thumbs.db
 .codex/
 .agents/
 .cursor/
-.claude/
+.claude/*
+!.claude/epic-playbook.md
 
 # --- Local ignored files ---
 .ignored/
